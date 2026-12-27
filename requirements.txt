@@ -4,3 +4,4 @@ langchain_classic
 openai
 python-dotenv
 langchain_community
+pypdf
